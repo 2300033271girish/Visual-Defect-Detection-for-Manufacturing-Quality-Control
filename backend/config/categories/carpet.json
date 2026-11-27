@@ -1,0 +1,36 @@
+{
+  "category": "carpet",
+  "name": "Carpet",
+  "type": "texture",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.6479,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/carpet/memory_bank.npy",
+  "metadata_path": "models/carpet/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.4307,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.9795,
+    "pixel_auroc": 0.9901,
+    "pixel_f1": 0.4395,
+    "mean_iou": 0.2864,
+    "mean_dice": 0.4114,
+    "latency_p50_ms": 148.0,
+    "training_images": 224,
+    "validation_images": 56,
+    "test_images": 117,
+    "memory_bank_patches": 3584
+  }
+}

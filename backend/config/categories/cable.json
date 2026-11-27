@@ -1,0 +1,36 @@
+{
+  "category": "cable",
+  "name": "Cable",
+  "type": "object",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.8223,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/cable/memory_bank.npy",
+  "metadata_path": "models/cable/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.6059,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.9322,
+    "pixel_auroc": 0.9719,
+    "pixel_f1": 0.6023,
+    "mean_iou": 0.4092,
+    "mean_dice": 0.5578,
+    "latency_p50_ms": 125.8,
+    "training_images": 180,
+    "validation_images": 44,
+    "test_images": 150,
+    "memory_bank_patches": 2880
+  }
+}

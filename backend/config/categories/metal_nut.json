@@ -1,0 +1,36 @@
+{
+  "category": "metal_nut",
+  "name": "Metal Nut",
+  "type": "object",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.7604,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/metal_nut/memory_bank.npy",
+  "metadata_path": "models/metal_nut/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.5636,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.998,
+    "pixel_auroc": 0.9557,
+    "pixel_f1": 0.7706,
+    "mean_iou": 0.4782,
+    "mean_dice": 0.6298,
+    "latency_p50_ms": 103.75,
+    "training_images": 176,
+    "validation_images": 44,
+    "test_images": 115,
+    "memory_bank_patches": 2816
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "category": "bottle",
+  "name": "Bottle",
+  "type": "object",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 180,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "image_threshold": 0.78,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 500,
+  "artifact_path": "models/bottle/memory_bank.npy",
+  "metadata_path": "models/bottle/metadata.json",
+  "pixel_threshold": 180,
+  "pixel_threshold_continuous": 0.4299,
+  "benchmark_metrics": {
+    "image_auroc": 0.9976,
+    "pixel_auroc": 0.9842,
+    "pixel_f1": 0.6721,
+    "mean_iou": 0.4739,
+    "mean_dice": 0.6255,
+    "latency_p50_ms": 99.11,
+    "training_images": 168,
+    "validation_images": 41,
+    "test_images": 83,
+    "memory_bank_patches": 2688
+  }
+}

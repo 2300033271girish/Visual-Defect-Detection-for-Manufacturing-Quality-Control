@@ -1,0 +1,9 @@
+{
+  "category": "cable",
+  "embedding_dimension": 1536,
+  "num_embeddings": 3000,
+  "reference_image_count": 224,
+  "is_synthetic_artifact": false,
+  "dataset_source": "MVTec AD full training set",
+  "extracted_at": "2026-11-25T02:49:11Z"
+}

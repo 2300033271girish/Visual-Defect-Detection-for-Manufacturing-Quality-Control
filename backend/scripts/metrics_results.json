@@ -1,0 +1,146 @@
+[
+  {
+    "category": "bottle",
+    "image_auroc": 1.0,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.9365,
+    "f1": 0.9672
+  },
+  {
+    "category": "cable",
+    "image_auroc": 0.9748,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.7609,
+    "f1": 0.8642
+  },
+  {
+    "category": "capsule",
+    "image_auroc": 0.7074,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.9043,
+    "recall": 0.7798,
+    "f1": 0.8374
+  },
+  {
+    "category": "carpet",
+    "image_auroc": 0.9956,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.9775,
+    "f1": 0.9886
+  },
+  {
+    "category": "grid",
+    "image_auroc": 0.7861,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.4035,
+    "f1": 0.575
+  },
+  {
+    "category": "hazelnut",
+    "image_auroc": 1.0,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.9714,
+    "f1": 0.9855
+  },
+  {
+    "category": "leather",
+    "image_auroc": 1.0,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.9891,
+    "f1": 0.9945
+  },
+  {
+    "category": "metal_nut",
+    "image_auroc": 0.998,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.9785,
+    "f1": 0.9891
+  },
+  {
+    "category": "pill",
+    "image_auroc": 0.9261,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.9353,
+    "recall": 0.922,
+    "f1": 0.9286
+  },
+  {
+    "category": "screw",
+    "image_auroc": 0.6294,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.7655,
+    "recall": 0.9328,
+    "f1": 0.8409
+  },
+  {
+    "category": "tile",
+    "image_auroc": 0.9971,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.9877,
+    "recall": 0.9524,
+    "f1": 0.9697
+  },
+  {
+    "category": "toothbrush",
+    "image_auroc": 0.8833,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 1.0,
+    "recall": 0.4667,
+    "f1": 0.6364
+  },
+  {
+    "category": "transistor",
+    "image_auroc": 0.9392,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.8929,
+    "recall": 0.625,
+    "f1": 0.7353
+  },
+  {
+    "category": "wood",
+    "image_auroc": 0.9842,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.9365,
+    "recall": 0.9833,
+    "f1": 0.9593
+  },
+  {
+    "category": "zipper",
+    "image_auroc": 0.9157,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.8855,
+    "recall": 0.9748,
+    "f1": 0.928
+  },
+  {
+    "category": "Overall",
+    "image_auroc": 0.9158,
+    "pixel_auroc": null,
+    "pro": null,
+    "precision": 0.9538,
+    "recall": 0.8436,
+    "f1": 0.88
+  }
+]

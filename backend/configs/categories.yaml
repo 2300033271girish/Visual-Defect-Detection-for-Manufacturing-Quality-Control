@@ -1,0 +1,61 @@
+categories:
+  - id: bottle
+    name: Bottle
+    type: object
+    description: Industrial bottle inspection for contamination, cracks, and structural defects.
+  - id: cable
+    name: Cable
+    type: object
+    description: Cable assembly inspection for insulation cut, missing wire, and bent pins.
+  - id: capsule
+    name: Capsule
+    type: object
+    description: Pharmaceutical capsule inspection for crack, fault, and squeeze defects.
+  - id: carpet
+    name: Carpet
+    type: texture
+    description: Textile carpet surface quality check for color defects, holes, and metal threads.
+  - id: grid
+    name: Grid
+    type: texture
+    description: Metal grid mesh inspection for broken threads and glue anomalies.
+  - id: hazelnut
+    name: Hazelnut
+    type: object
+    description: Agricultural hazelnut inspection for cracks, holes, and print issues.
+  - id: leather
+    name: Leather
+    type: texture
+    description: Natural leather material check for cuts, folds, glue, and color spots.
+  - id: metal_nut
+    name: Metal Nut
+    type: object
+    description: Precision metal fastener inspection for scratch, color, and thread defects.
+  - id: pill
+    name: Pill
+    type: object
+    description: Pharmaceutical pill inspection for color, combined defects, and cracks.
+  - id: screw
+    name: Screw
+    type: object
+    description: Metal screw inspection for thread manipulation, scratch, and shape deformation.
+  - id: tile
+    name: Tile
+    type: texture
+    description: Ceramic tile surface check for cracks, oil spots, and edge damage.
+  - id: toothbrush
+    name: Toothbrush
+    type: object
+    description: Consumer product inspection for defective tufts and molding issues.
+  - id: transistor
+    name: Transistor
+    type: object
+    description: Electronic semiconductor package inspection for damaged pin, cut lead, and bent pins.
+  - id: wood
+    name: Wood
+    type: texture
+    description: Natural wood veneer surface check for hole, knot, and color defects.
+  - id: zipper
+    name: Zipper
+    type: object
+    description: Mechanical zipper fastener inspection for broken teeth, fabric split, and rough edges.

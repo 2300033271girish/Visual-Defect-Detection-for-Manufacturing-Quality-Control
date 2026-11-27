@@ -1,0 +1,36 @@
+{
+  "category": "screw",
+  "name": "Screw",
+  "type": "object",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.695,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/screw/memory_bank.npy",
+  "metadata_path": "models/screw/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.5477,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.6089,
+    "pixel_auroc": 0.9635,
+    "pixel_f1": 0.1823,
+    "mean_iou": 0.107,
+    "mean_dice": 0.1755,
+    "latency_p50_ms": 132.0,
+    "training_images": 256,
+    "validation_images": 64,
+    "test_images": 160,
+    "memory_bank_patches": 4096
+  }
+}

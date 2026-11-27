@@ -1,0 +1,14 @@
+# PatchCore Anomaly Detection Model Configuration
+backbone: resnet50
+pretrained_source: imagenet
+input_size: [224, 224]
+feature_layers:
+  - layer2
+  - layer3
+target_spatial_resolution: [28, 28]
+patch_grid: [28, 28]
+distance_metric: euclidean
+normalization: l2
+scoring_strategy: top_k_max # Options: max, mean, top_k_max
+top_k_patches: 9
+model_version: patchcore_v1_cp2

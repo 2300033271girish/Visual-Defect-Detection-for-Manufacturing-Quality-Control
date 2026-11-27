@@ -1,0 +1,9 @@
+{
+  "category": "carpet",
+  "embedding_dimension": 1536,
+  "num_embeddings": 3584,
+  "training_images_used": 280,
+  "is_synthetic_artifact": false,
+  "dataset_source": "MVTec AD archive (8)",
+  "extracted_at": "2026-11-25T02:29:25Z"
+}

@@ -1,0 +1,36 @@
+{
+  "category": "zipper",
+  "name": "Zipper",
+  "type": "object",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.547,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/zipper/memory_bank.npy",
+  "metadata_path": "models/zipper/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.3983,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.9005,
+    "pixel_auroc": 0.951,
+    "pixel_f1": 0.38,
+    "mean_iou": 0.2531,
+    "mean_dice": 0.3884,
+    "latency_p50_ms": 105.42,
+    "training_images": 192,
+    "validation_images": 48,
+    "test_images": 151,
+    "memory_bank_patches": 3072
+  }
+}

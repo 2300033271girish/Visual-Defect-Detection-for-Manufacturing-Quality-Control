@@ -1,0 +1,36 @@
+{
+  "category": "tile",
+  "name": "Tile",
+  "type": "texture",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.7405,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/tile/memory_bank.npy",
+  "metadata_path": "models/tile/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.5343,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.9755,
+    "pixel_auroc": 0.9466,
+    "pixel_f1": 0.6135,
+    "mean_iou": 0.4668,
+    "mean_dice": 0.5964,
+    "latency_p50_ms": 114.96,
+    "training_images": 184,
+    "validation_images": 46,
+    "test_images": 117,
+    "memory_bank_patches": 2944
+  }
+}

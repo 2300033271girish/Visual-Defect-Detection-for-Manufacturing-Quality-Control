@@ -1,0 +1,36 @@
+{
+  "category": "transistor",
+  "name": "Transistor",
+  "type": "object",
+  "enabled": true,
+  "threshold_method": "fixed",
+  "optimal_pixel_threshold": 160,
+  "image_threshold": 0.8278,
+  "gaussian_blur_kernel": [
+    7,
+    7
+  ],
+  "morphology_kernel_size": [
+    5,
+    5
+  ],
+  "min_box_area": 100,
+  "artifact_path": "models/transistor/memory_bank.npy",
+  "metadata_path": "models/transistor/metadata.json",
+  "pixel_threshold": 160,
+  "pixel_threshold_continuous": 0.586,
+  "threshold_scale": "0-255",
+  "threshold_source": "colab_cell74_validated",
+  "benchmark_metrics": {
+    "image_auroc": 0.8271,
+    "pixel_auroc": 0.8744,
+    "pixel_f1": 0.4288,
+    "mean_iou": 0.2397,
+    "mean_dice": 0.3618,
+    "latency_p50_ms": 131.9,
+    "training_images": 171,
+    "validation_images": 42,
+    "test_images": 100,
+    "memory_bank_patches": 2736
+  }
+}

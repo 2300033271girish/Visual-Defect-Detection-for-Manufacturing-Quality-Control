@@ -1,0 +1,9 @@
+{
+  "category": "leather",
+  "embedding_dimension": 1536,
+  "num_embeddings": 3136,
+  "training_images_used": 245,
+  "is_synthetic_artifact": false,
+  "dataset_source": "MVTec AD archive (8)",
+  "extracted_at": "2026-11-25T02:57:12Z"
+}

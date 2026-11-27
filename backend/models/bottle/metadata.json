@@ -1,0 +1,9 @@
+{
+  "category": "bottle",
+  "embedding_dimension": 1536,
+  "num_embeddings": 2688,
+  "training_images_used": 209,
+  "is_synthetic_artifact": false,
+  "dataset_source": "MVTec AD archive (8)",
+  "extracted_at": "2026-11-25T02:00:46Z"
+}
